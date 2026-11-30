@@ -20,6 +20,7 @@ namespace FrontEnd.Models
         public string Apellido2 { get; set; } = string.Empty;
 
         [Display(Name = "Teléfono")]
+        [Phone]
         public string Telefono { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe seleccionar una especialidad")]
