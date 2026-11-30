@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="D:/Documentos/Proyectos/AsistenciaProfesores/BusinessLogicLevel/BusinessLogicLevel.csproj" />
-  <Project Path="D:/Documentos/Proyectos/AsistenciaProfesores/DataAccessLevel/DataAccessLevel.csproj" />
-  <Project Path="D:/Documentos/Proyectos/AsistenciaProfesores/Entities/Entities.csproj" />
-  <Project Path="D:/Documentos/Proyectos/AsistenciaProfesores/FrontEnd/FrontEnd.csproj" />
+  <Project Path="BusinessLogicLevel/BusinessLogicLevel.csproj" />
+  <Project Path="DataAccessLevel/DataAccessLevel.csproj" />
+  <Project Path="Entities/Entities.csproj" />
+  <Project Path="FrontEnd/FrontEnd.csproj" />
 </Solution>
